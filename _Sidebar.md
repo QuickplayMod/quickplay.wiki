@@ -1,1 +1,1 @@
-[Home](https://bugg.co/quickplay/wiki/)
+**[Home](https://bugg.co/quickplay/wiki/)**
