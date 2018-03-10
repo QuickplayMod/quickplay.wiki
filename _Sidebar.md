@@ -1,0 +1,1 @@
+[Home](https://bugg.co/quickplay/wiki/)
