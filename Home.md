@@ -10,7 +10,7 @@ This has been renamed to keybinding. You can bind both game GUIs and individual 
 ### What's the difference between Quickplay and Quickplay Premium?
 Nothing much at the moment. More is planned for the future, but the biggest difference at the moment is Quickplay Glyphs. More features & information at https://bugg.co/quickplay/premium/(edited)
 ### What's a Quickplay Glyph/What's that Glyph over your head?
-Quickplay Glyphs are similar to 5zig capes, but instead of an image on a cape, it's an image floating above your head. These Glyphs are visible to anyone using a Quickplay version >= 2.0.0-beta.4, but you can only have your own if you own Quickplay Premium.
+Quickplay Glyphs are similar to 5zig capes, but instead of an image on a cape, it's an image floating above your head. These Glyphs are visible to anyone using a Quickplay version >= `2.0.0-beta.4`, but you can only have your own if you own Quickplay Premium.
 ### How do I get Premium?
 Quickplay Premium costs $5.00 for life, but there is a free 7 day trial at https://bugg.co/quickplay/premium/trial/. Install both the Quickplay Premium .jar AND the normal Quickplay .jar, otherwise you will get an error. If you install the Premium.jar and don't have premium, nothing will happen.(edited)
 ### I have Premium, how do I create a Glyph?
