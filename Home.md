@@ -15,6 +15,7 @@ Quickplay Glyphs are similar to 5zig capes, but instead of an image on a cape, i
 Quickplay Premium costs $5.00 for life, but there is a free 7 day trial at https://bugg.co/quickplay/premium/trial/. Install both the Quickplay Premium .jar AND the normal Quickplay .jar, otherwise you will get an error. If you install the Premium.jar and don't have premium, nothing will happen.(edited)
 ### I have Premium, how do I create a Glyph?
 To start creating your Glyph, you have to 1) have Quickplay Premium .jar installed and 2) authorize yourself. To Authorize yourself, do `/qp premium auth <APIToken>`. After that, you can set the image of your Glyph by doing `/qp premium glyph set <imageURL>`. The image will take up to 10 minutes to start displaying for others. After 10 minutes, any clients that start up will see your Glyph (this means that you'll have to restart to see your own Glyph).
+
 _N.B.1_: If you already have a Glyph and try modifying it, Quickplay will attempt to update your Glyph to display the changes, but this doesn't always work. Note that this doesn't mean the changes apply immediately for others though, and it's simply a preview of what it'll look like after the 10 minutes pass.
 
 _N.B.2_: You are able to change various settings with the Glyph such as the height and size. At the moment you cannot change whether the glyph will display in-game or not due to concerns with the rules, but that is planned.
