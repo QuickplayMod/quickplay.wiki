@@ -7,6 +7,8 @@ Quickplay is a free-to-download open-source [Minecraft](https://minecraft.net) m
 This wiki is currently a WIP, but here is a temporary FAQ:
 ### How do I add favorites?
 This has been renamed to keybinding. You can bind both game GUIs and individual game modes to keys by right-clicking them and then clicking "Bind to key...".
+### How do I get rid of/move the text at the top of my screen displaying where I am?
+This is referred to as "Instance Display". You can toggle it or change different properties of it by doing `/qp config` and then scrolling down to the "Instance Display" section.
 ### What's the difference between Quickplay and Quickplay Premium?
 Nothing much at the moment. More is planned for the future, but the biggest difference at the moment is Quickplay Glyphs. More features & information at [https://bugg.co/quickplay/premium/](https://bugg.co/quickplay/premium/)
 ### What's a Quickplay Glyph/What's that Glyph over your head?
