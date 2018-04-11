@@ -6,9 +6,9 @@ After Minecraft Forge is installed, open your [`.minecraft`](https://minecraft.g
 
 Now you need to download Quickplay. Quickplay currently supports Minecraft 1.8.8 through 1.12.2. Click the appropriate link below to download the proper version:
 
-Minecraft **1.8.8** through **1.8.9**: https://bugg.co/quickplay/update/1.8.9-latest/<br>
-Minecraft **1.9** through **1.11.2**: https://bugg.co/quickplay/update/1.9-latest/<br>
-Minecraft **1.12** through **1.12.2**: https://bugg.co/quickplay/update/1.12-latest/
+Minecraft **1.8.8** through **1.8.9**: [https://bugg.co/quickplay/update/1.8.9-latest/](https://bugg.co/quickplay/update/1.8.9-latest/)<br>
+Minecraft **1.9** through **1.11.2**: [https://bugg.co/quickplay/update/1.9-latest/](https://bugg.co/quickplay/update/1.9-latest/)<br>
+Minecraft **1.12** through **1.12.2**: [https://bugg.co/quickplay/update/1.12-latest/](https://bugg.co/quickplay/update/1.12-latest/)
 
 This will download a `.jar` file. Depending on your browser and security settings, you might get a warning telling you the file you're downloading is untrustworthy. This is normal as the file is a `.jar` file that your browser does not recognize. You can accept the file.
 
@@ -19,9 +19,9 @@ You're done! Quickplay is installed. If you boot up your game, you should be abl
 ## Premium Installation
 If you have a Quickplay Premium subscription, installation of the Quickplay Premium `.jar` is mostly the same as normal Quickplay. Instead of the downloads provided above, these are the links to the latest Premium downloads:
 
-Minecraft **1.8.8** through **1.8.9**: https://bugg.co/quickplay/update/1.8.9-premium-latest/<br>
-Minecraft **1.9** through **1.11.2**: https://bugg.co/quickplay/update/1.9-premium-latest/<br>
-Minecraft **1.12** through **1.12.2**: https://bugg.co/quickplay/update/1.12-premium-latest/
+Minecraft **1.8.8** through **1.8.9**: [https://bugg.co/quickplay/update/1.8.9-premium-latest/](https://bugg.co/quickplay/update/1.8.9-premium-latest/)<br>
+Minecraft **1.9** through **1.11.2**: [https://bugg.co/quickplay/update/1.9-premium-latest/](https://bugg.co/quickplay/update/1.9-premium-latest/)<br>
+Minecraft **1.12** through **1.12.2**: [https://bugg.co/quickplay/update/1.12-premium-latest/](https://bugg.co/quickplay/update/1.12-premium-latest/)
 
 **NOTE: If you install Quickplay Premium, you must have both the Quickplay and Quickplay Premium `.jar`s installed. They work together. Quickplay Premium does not replace Quickplay.**
 
