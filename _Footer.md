@@ -1,1 +1,1 @@
-Copyright © bugfroggy 2018 | [https://bugg.co/quickplay/wiki/](https://bugg.co/quickplay/wiki/)
+Copyright © bugfroggy 2019 | [https://bugg.co/quickplay/wiki/](https://bugg.co/quickplay/wiki/)
